@@ -7,7 +7,8 @@
     "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
     "dev:client": "vite",
     "dev:server": "node server/index.js",
-    "build": "vite build"
+    "build": "vite build",
+    "start:windows": "powershell -NoProfile -ExecutionPolicy Bypass -File ./start_dif_checklist_windows.ps1"
   },
   "dependencies": {
     "cors": "^2.8.2",
